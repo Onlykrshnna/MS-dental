@@ -2,7 +2,7 @@ import { r as __toESM } from "../_runtime.mjs";
 import { n as require_jsx_runtime, r as require_react, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { M as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-Ci9mWO6T.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-B1MdWsbP.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var styles_default = "/assets/styles-pif7Du9d.css";
@@ -147,21 +147,21 @@ function RootComponent() {
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Outlet, {})
 	});
 }
-var $$splitComponentImporter = () => import("./routes-D58GVY6x.mjs");
+var $$splitComponentImporter = () => import("./routes-fCH0v3wB.mjs");
 var rootRouteChildren = { IndexRoute: createFileRoute("/")({
 	head: () => ({ meta: [
-		{ title: "Dr. Harshal's dental Clinic — Best Dental Clinic in Sadashiv Peth, Pune" },
+		{ title: "MS DENTAL CLINIC — Best Dental Clinic in Gujrat, Pakistan" },
 		{
 			name: "description",
-			content: "Expert dental care in Sadashiv Peth, Pune. 4.9★ from 276 patients. Invisalign, implants, veneers, teeth whitening, and preventive care."
+			content: "Expert dental care in Gujrat, Pakistan. 4.9★ from 157 patients. Invisalign, implants, veneers, teeth whitening, and preventive care."
 		},
 		{
 			property: "og:title",
-			content: "Dr. Harshal's dental Clinic — Sadashiv Peth, Pune"
+			content: "MS DENTAL CLINIC — Gujrat, Pakistan"
 		},
 		{
 			property: "og:description",
-			content: "Healthy teeth and gums start with the right habits. Visit Dr. Harshal's dental Clinic for advanced, painless, and personalized dental treatments."
+			content: "Healthy teeth and gums start with the right habits. Visit MS DENTAL CLINIC for advanced, painless, and personalized dental treatments."
 		}
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter, "component")
